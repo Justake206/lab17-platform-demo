@@ -22,6 +22,8 @@ cmake --build build --config Release
 bash
 cmake -S . -B build -DCMAKE_PREFIX_PATH=/path/to/Qt/6.8.3/gcc_64
 cmake --build build
+
+```
 Что демонстрирует
 Условная компиляция: Q_OS_WIN / Q_OS_MACOS / Q_OS_LINUX / Q_OS_UNIX (от узких к широким).
 
@@ -62,7 +64,7 @@ call env.bat
 cmake -S . -B build -G "Visual Studio 17 2022" -A x64 -DCMAKE_PREFIX_PATH="C:\Qt\6.8.3\msvc2022_64"
 cmake --build build --config Release
 Ожидаемый результат: PlatformDemo.vcxproj -> D:\LR17\build\Release\PlatformDemo.exe.
-
+```
 Запуск
 Запустите build\Release\PlatformDemo.exe (через Ctrl+F5 в VS или двойным кликом — но для второго нужны DLL; проще через VS).
 
